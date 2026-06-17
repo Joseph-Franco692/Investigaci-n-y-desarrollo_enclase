@@ -1,8 +1,0 @@
-com\example\repasoreactivo\controller\ProductoBloqueanteController.class
-com\example\repasoreactivo\model\Producto.class
-com\example\repasoreactivo\RepasoReactivoApplication.class
-com\example\repasoreactivo\dto\ProductoDto.class
-com\example\repasoreactivo\config\DatabaseConfig.class
-com\example\repasoreactivo\controller\ProductoReactivoController.class
-com\example\repasoreactivo\repository\ProductoRepository.class
-com\example\repasoreactivo\service\ProductoService.class
